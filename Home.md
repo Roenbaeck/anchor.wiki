@@ -7,3 +7,10 @@ A fixed model can rarely survive for any longer periods of time. At some point a
 
 ## Licenses
 The Anchor Modeling Technique is free to use. Presentations and articles are subject to the Creative Commons Attribution-ShareAlike License, unless otherwise stated. The Online Modeling Tool is licensed using the MIT License. Models created using the technique with or without the tool are completely free from licenses and can be used in any way the creator of the model desires. We claim no rights whatsoever over the resulting models.
+
+## Run the modeler local
+Download the code in a folder. You can get it running in FireFox without running a server!
+Depending on the version of FireFox:
+You have to go to about:config and set privacy.file_unique_origin as false. 
+This is now deprecated in newer versions of FirFox instead set security.fileuri.strict_origin_policy to false.
+Then you can run the AM tool local on Firefox :-)
