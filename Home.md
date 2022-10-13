@@ -11,6 +11,6 @@ The Anchor Modeling Technique is free to use. Presentations and articles are sub
 ## Run the modeler local
 Download the code in a folder. You can get it running in FireFox without running a server!
 Depending on the version of FireFox:
-You have to go to about:config and set privacy.file_unique_origin as false. 
-This is now deprecated in newer versions of FirFox instead set security.fileuri.strict_origin_policy to false.
-Then you can run the AM tool local on Firefox :-)
+You have to go to about:config and set privacy.file_unique_origin as false. This is now deprecated. 
+In newer versions of FirFox instead you can set security.fileuri.strict_origin_policy to false.
+Now you can open the index.html file in FireFox the modeler and the code generation works.
